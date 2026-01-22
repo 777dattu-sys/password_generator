@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: #ffffff;
+    width: 350px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+.container h1 {
+    text-align: center;
+    margin-bottom: 5px;
+    font-size: 24px;
+}
+
+.container p {
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Password Output */
+.output-box {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.output-box input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px 0 0 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.output-box button {
+    padding: 10px 14px;
+    border: none;
+    background: #1d2671;
+    color: #fff;
+    border-radius: 0 6px 6px 0;
+    cursor: pointer;
+}
+
+.output-box button:hover {
+    background: #141a52;
+}
+
+/* Settings */
+.settings {
+    margin-bottom: 20px;
+}
+
+.setting {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.setting input[type="number"] {
+    width: 60px;
+    padding: 5px;
+}
+
+/* Generate Button */
+.generate-btn {
+    width: 100%;
+    padding: 12px;
+    background: #c33764;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.generate-btn:hover {
+    background: #a52a52;
+}
